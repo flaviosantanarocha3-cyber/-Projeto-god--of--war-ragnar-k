@@ -2,11 +2,11 @@
 
 Landing page temática inspirada em **God of War Ragnarök**, desenvolvida com HTML, CSS e JavaScript, contando com carrossel interativo de personagens e animações de rolagem.
 
-![alt text](image.png)
+!![alt text](<image (3).png>)[alt text](image.png)
 
 ## ✨ Seções e Funcionalidades
 
-- **Cabeçalho (`<header>`):** Exibe os logotipos da Sony e de *God of War Ragnarök*, além da indicação de continuação de *God of War (2018)* e plataformas **PS4** e **PS5**.
+- **Cabeçalho (`<header>`):** Exibe os logotipos da Sony e de _God of War Ragnarök_, além da indicação de continuação de _God of War (2018)_ e plataformas **PS4** e **PS5**.
 - **Hero (`s-hero`):** Apresenta o título principal, chamada sobre os nove reinos (incluindo Asgard e Vanaheim) e atalho para a seção de trailer.
 - **Trailer (`s-trailer`):** Destaque para o trailer oficial no YouTube (`https://www.youtube.com/watch?v=k6MP7S3Utco&t=11s`), thumbnail animada e aviso de classificação indicativa (18 anos).
 - **Informações Gerais (`s-info-geral`):** Lista de recursos e destaques como jogo desconectado, campanha única, suporte remoto, vibração, gatilho adaptativo e suporte de ajuda.
@@ -45,3 +45,4 @@ Landing page temática inspirada em **God of War Ragnarök**, desenvolvida com H
 │   └── section.css
 ├── index.html
 └── script.js
+```
